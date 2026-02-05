@@ -1,5 +1,9 @@
 # Melhores-Praticas-de-Estagio
 14ª edição do Prêmio Melhores Práticas de Estágio na Prefeitura de São Paulo (2025)
+
+
+
+
 🌱 Site Informativo sobre Políticas Sustentáveis - Projeto de Melhores Práticas
 Este projeto foi desenvolvido como parte do programa de Melhores Práticas de Estágio da Prefeitura Municipal de São Paulo. O objetivo é criar um site informativo sobre políticas sustentáveis, promovendo a conscientização e o acesso facilitado a informações relevantes sobre sustentabilidade no âmbito urbano e governamental.
 
